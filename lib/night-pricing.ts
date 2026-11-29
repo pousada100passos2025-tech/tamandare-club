@@ -18,7 +18,7 @@ export function isNightPriceActive(at: Date = new Date()): boolean {
     throw new Error("Não foi possível determinar o horário da precificação.");
   }
   const minutes = hour * 60 + minute;
-  return minutes >= 23 * 60 + 30 || minutes < 6 * 60;
+  return minutes >= 23 * 60 || minutes < 6 * 60;
 }
 
 export function effectivePriceCents(basePriceCents: number, at: Date = new Date()): number {
